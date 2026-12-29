@@ -19,7 +19,7 @@ export default defineConfig({
 
     sidebar: [
       {
-        text: 'Kapitel 1: Alles neu',
+        text: 'Kapitel 1',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-01/01-wortschatz' },
@@ -29,7 +29,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 2: Wir bleiben im Gespräch',
+        text: 'Kapitel 2',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-02/01-wortschatz' },
@@ -39,7 +39,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 3: Fair im Handel',
+        text: 'Kapitel 3',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-03/01-wortschatz' },
@@ -49,7 +49,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 4: Geht das noch besser?',
+        text: 'Kapitel 4',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-04/01-wortschatz' },
@@ -59,7 +59,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 5: Weil Sie es wert sind',
+        text: 'Kapitel 5',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-05/01-wortschatz' },
@@ -69,7 +69,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 6: Alles nach Paragraf',
+        text: 'Kapitel 6',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-06/01-wortschatz' },
@@ -79,7 +79,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 7: Für die Firma',
+        text: 'Kapitel 7',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-07/01-wortschatz' },
@@ -89,7 +89,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 8: Das hat Konsequenzen',
+        text: 'Kapitel 8',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-08/01-wortschatz' },
@@ -99,7 +99,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 9: Was kommt jetzt?',
+        text: 'Kapitel 9',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-09/01-wortschatz' },
@@ -109,7 +109,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Kapitel 10: Den Job will ich',
+        text: 'Kapitel 10',
         collapsed: true,
         items: [
           { text: 'Wortschatz', link: '/kapitel-10/01-wortschatz' },
