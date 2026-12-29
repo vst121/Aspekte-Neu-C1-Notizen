@@ -20,7 +20,7 @@ export default defineConfig({
           { text: 'Wortschatz', link: '/kapitel-01/01-wortschatz' },
           { text: 'Grammatik', link: '/kapitel-01/02-grammatik' },
           { text: 'Redemittel & Kommunikation', link: '/kapitel-01/03-redemittel-und-kommunikation' },
-          { text: '04 telc C1 Training', link: '/kapitel-01/04-telc-c1-training' }
+          { text: 'Telc C1 Training', link: '/kapitel-01/04-telc-c1-training' }
         ]
       }
     ]
