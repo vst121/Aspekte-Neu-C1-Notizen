@@ -1,4 +1,4 @@
-# Kapitel 01: Alltägliches – Grammatik (S. 1–23)
+# Kapitel 01: Alltägliches – Grammatik 
 
 ## 1. Komplexe Satzverbindungen & Konnektoren auf C1-Niveau
 

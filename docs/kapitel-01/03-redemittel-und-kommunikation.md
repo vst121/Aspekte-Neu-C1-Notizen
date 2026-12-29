@@ -1,4 +1,4 @@
-# Kapitel 01: Alltägliches – Redemittel & Kommunikation (S. 1–23)
+# Kapitel 01: Alltägliches – Redemittel & Kommunikation 
 
 ## 1. Gesprächseinstieg & Rahmung
 * *Ausgangspunkt der heutigen Debatte ist die Frage, wie sich alltägliche Routinen unter veränderten Rahmenbedingungen stabilisieren lassen.*
