@@ -1,38 +1,35 @@
 # Kapitel 02: Hast du Worte? – Prüfungstraining C1
 
-## 1. Prüfungsüberblick: telc Deutsch C1 Hochschule
-* **Aufbau:** Schriftliche Prüfung (Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck) und Mündliche Prüfung (Vortrag, Diskussion).
-* **Fokus im Kapitel:** Sprachwandel, Sprachkritik, Fachsprache vs. Alltagssprache, Rhetorik und digitale Textformen.
+## 1. Leseverstehen (Simulation: Die neue Dialektik)
+* **Aufgabenformat:** Entscheide bei den Aussagen (1–4), ob sie **mit dem Text übereinstimmen (a)**, **nicht übereinstimmen (b)** oder **im Text nicht vorkommen (c)**.
+  1. Bis vor einigen Jahren wurde Dialektsprechenden häufig Bildung und Intelligenz abgesprochen.
+  2. In Niedersachsen können Schulkinder im Unterricht Platt lernen.
+  3. Im Fernsehen werden Nachrichten inzwischen ausschließlich in reinem Hochdeutsch ausgestrahlt.
+  4. In allen Bundesländern ist Dialekt ab dem kommenden Schuljahr Pflichtfach.
 
-## 2. Leseverstehen (LV 1–3)
-* **LV 1 (Globalverstehen / Zuordnung):** Kernaussagen von Essays und Glossen zum Sprachgebrauch erfassen; rhetorische Spitzen von der Hauptthese trennen.
-* **LV 2 (Detailverstehen / Multiple Choice):** Feinheiten bei Konjunktiv I, Modalpartikeln und Einschränkungen (*nur insofern, als*) genau prüfen.
-* **LV 3 (Selektives Verstehen):** Argumentative Belege und Gegenpositionen gezielt zuordnen; Paraphrasen erkennen.
-* **Zeitmanagement:** Bei komplexen Satzgefügen zuerst Haupt- und Nebensatzstruktur sichern, dann Detailfragen beantworten.
+## 2. Hörverstehen (Simulation: Schlagfertigkeit & Abwehrstrategien)
+* **Aufgabenformat:** Ordne die Strategien (1–4) den passenden Beschreibungen (A–E) zu.
+  1. *Ironisierung*
+  2. *Verwirren*
+  3. *Ins Leere laufen lassen*
+  4. *Kontern*
+  * **A:** gleichgültig oder gelangweilt reagieren
+  * **B:** dem Angreifer zustimmen und die Aussage zuspitzen
+  * **C:** mit einer unerwarteten Reaktion einen Moment zum Nachdenken erzwingen
+  * **D:** das Thema aufgreifen und gegen den Gegner wenden
+  * **E:** formell eine schriftliche Beschwerde einreichen
 
-## 3. Sprachbausteine (SB 1–2)
-* **SB 1 (Kontextbezogene Lücken):** Konnektoren, Präpositionen, Relativbezüge und Genus-/Kasusmarkierungen systematisch abgleichen.
-* **SB 2 (Wortbank / Strukturwortschatz):** Funktionsverbgefüge (*zum Ausdruck bringen, Bezug nehmen auf*), Nominalisierungen und passende Partikelverben einsetzen.
-* **Typische Fehlerquellen:** Verwechslung von *indem* und *dadurch, dass*, falsche Rektion bei *Bezug nehmen auf + Akk.*, unpassender Modus in der indirekten Rede.
+## 3. Sprachbausteine (Simulation: Redewiedergabe & Nominalisierung)
+* **Aufgabenformat:** Ergänze die Lücken (1–4) im C1-Register.
+  1. ______ der Professorin Miriam Meckel sind Sendepausen für die Verarbeitung von Informationen unverzichtbar.
+  2. Der Sprachforscher betont, Sprache ______ keinem starren System unterworfen.
+  3. Die ______ von den Normen der Muttersprache gehört beim Spracherwerb von Kindern dazu.
+  4. ______ im Text beschrieben wird, ersetzt der ständige Zugriff auf Daten keine echte Konzentration.
 
-## 4. Hörverstehen (HV 1–3)
-* **HV 1 (Einzeläußerungen / Kurztexte):** Ironie, Unterton und Registerwechsel in kurzen Stellungnahmen erkennen.
-* **HV 2 (Gespräch / Interview):** Positionen von Sprachwissenschaftlern, Journalisten und Laien sauber trennen.
-* **HV 3 (Vortrag / Feature):** Gliederungssignale, Definitionen und Fazitpunkte stichwortartig festhalten.
+## 4. Schriftlicher Ausdruck (Simulation: Leserbrief zum Thema Dialekt)
+* **Aufgabe:** Verfasse einen Leserbrief (ca. 300–350 Wörter) als Reaktion auf *„Karrierebremse Dialekt“* oder *„Dialekt als Zweitsprache“*.
+* **Strukturvorgabe:** Betreff, Bezug zum Artikel, eigene Position mit Argumenten/Beispielen, Nominal- und Verbalstil im Gleichgewicht, Fazit/Ausblick.
 
-## 5. Schriftlicher Ausdruck (SA)
-* **Aufgabenformat:** Erörterung / Stellungnahme zu einem sprach- oder medienpolitischen Thema (ca. 350 Wörter als Richtwert im telc-Kontext).
-* **Empfohlene Gliederung:**
-  1. **Einleitung:** Sprachliches Phänomen oder Zitat als Aufhänger + Problemfrage.
-  2. **Darstellung & Analyse:** Ursachen und Funktionen des beobachteten Sprachgebrauchs.
-  3. **Kontroverse / Abwägung:** Sprachkritik vs. funktionale Anpassung.
-  4. **Eigene Positionierung & Fazit:** Differenzierte Haltung und Konsequenzen für Bildung/Öffentlichkeit.
-* **Qualitätskriterien:** Kohärente Übergänge, präziser C1-Wortschatz ohne Floskeln, konsistentes Register, korrekte Interpunktion.
-
-## 6. Mündlicher Ausdruck (MA)
-* **Teil 1 – Kurzer Vortrag (ca. 3 Minuten):** These klar formulieren, zwei anschauliche Beispiele aus Alltag oder Medien anführen, sauber abschließen.
-* **Teil 2 – Diskussion:** Auf Vorredner eingehen (*„Anknüpfend an …“*), Begriffe schärfen, Kompromisslinien aufzeigen.
-
-## 7. Übungsaufgabe (telc-Simulation)
-* **Schreibimpuls:** *„Verarmt unsere Sprache durch digitale Abkürzungen und Anglizismen – oder entsteht lediglich ein neues Register für schnelle Kommunikation?“*
-* **Bearbeitungsvorgabe:** Verfasse eine Stellungnahme mit mindestens zwei Funktionsverbgefügen, einem Konjunktiv-I- oder Konjunktiv-II-Beleg zur Redewiedergabe und einer klaren Abwägung.
+## 5. Mündlicher Ausdruck (Simulation: Vortrag & Diskussion)
+* **Teil 1 – Kurzer Vortrag (ca. 3 Min.):** *„Ständige Erreichbarkeit – Produktivitätsgewinn oder Verlust an Denkraum?“*
+* **Teil 2 – Diskussion & Zusammenfassung:** Diskutiere die These *„Dialekte sind Teil der Kultur und müssen erhalten werden!“* und fasse die letzten Minuten (Thema, Verlauf, Ergebnis) strukturiert zusammen.

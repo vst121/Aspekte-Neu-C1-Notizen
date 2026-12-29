@@ -1,28 +1,18 @@
 # Kapitel 02: Hast du Worte? – Redemittel & Kommunikation
 
-## 1. Gesprächseinstieg & Rahmung
-* *Die Frage, ob uns die Worte ausgehen, berührt das Verhältnis von Denken, Wahrnehmung und gesellschaftlicher Teilhabe.*
-* *Auffällig ist, dass Sprachdebatten oft als Stellvertreterkonflikte für tiefere kulturelle Umbrüche geführt werden.*
-* *Ich möchte zunächst klären, woran wir sprachliche Qualität im C1-Kontext überhaupt messen.*
+## 1. Redewiedergabe in Berichten & Kommentaren (Modul 1)
+* *Laut der Professorin Miriam Meckel …*
+* *Nach Angaben von Kerstin Cuhls … / Ihrer Meinung nach …*
+* *Dem zweiten Text zufolge …*
+* *Wie Kerstin Cuhls berichtet, … / Wie es im ersten Text heißt, …*
 
-## 2. Differenzieren, Abwägen & Relativieren
-* *Zwischen berechtigter Sprachpflege und puristischer Abwehr verläuft eine schmale Trennlinie.*
-* *Man sollte Sprachwandel nicht vorschnell mit Sprachverfall gleichsetzen.*
-* *Die Formulierung trifft den Kern, bedarf aber im rechtlichen Kontext einer schärferen Eingrenzung.*
-* *In vielen Fällen geht es weniger um fehlende Wörter als um mangelnde Bereitschaft zur Präzisierung.*
+## 2. Eigene Meinung ausdrücken & Gründe/Beispiele anführen (Modul 4)
+* **Meinung:** *Meiner Auffassung nach …*, *Ich bin der festen Überzeugung, dass …*, *Meines Erachtens ist das …*, *Ich vertrete die Ansicht, dass …*, *Für mich steht fest, dass …*
+* **Gründe & Beispiele:** *Das hat folgende Gründe: …*, *Das kann man beispielsweise an … sehen.*, *Man kann das mit den folgenden Beispielen verdeutlichen: …*, *Man muss hierbei berücksichtigen, dass …*
 
-## 3. Einwände formulieren & konstruktiv entkräften
-* *Dem Argument der Sprachökonomie lässt sich entgegenhalten, dass extreme Verkürzungen Mehrdeutigkeit erzeugen.*
-* *So nachvollziehbar der Wunsch nach Einheitlichkeit ist, so problematisch ist die Ausblendung von Minderheitenperspektiven.*
-* *Selbst wenn man Lehnwörter kritisch betrachtet, bleibt ihr pragmatischer Nutzen in internationalen Teams unbestritten.*
+## 3. Zustimmen & Ablehnen in der Diskussion (Modul 4)
+* **Zustimmen:** *Ich bin der gleichen Ansicht, da …*, *Dem kann ich zustimmen, weil …*, *Dem kann ich mich nur anschließen.*, *Dieses Argument leuchtet mir ein …*, *Da kann ich dir/Ihnen nur völlig recht geben …*
+* **Ablehnen:** *Dieser Aussage muss ich widersprechen, denn …*, *Dagegen kann man einwenden, dass …*, *Gegen diese Behauptung spricht, dass …*, *Dem kann ich nicht/nur bedingt/nur teilweise zustimmen, da …*, *Das überzeugt mich nicht, weil …*
 
-## 4. Schriftliche & mündliche Kommunikation im Sprachdiskurs
-
-### 4.1 Präzisieren, Korrigieren & Rückfragen
-* *Um Missverständnisse zu vermeiden, möchte ich meine vorherige Aussage wie folgt präzisieren: …*
-* *Genau genommen meinte ich nicht …, sondern vielmehr …*
-* *Könnten Sie den Begriff … in diesem Zusammenhang noch einmal operationalisieren?*
-
-### 4.2 Moderation & Konsensbildung
-* *Halten wir fest, dass beide Seiten Verständlichkeit anstreben, auch wenn die Mittel umstritten sind.*
-* *Vielleicht lässt sich der Konflikt auflösen, indem wir zwischen Fachjargon und Öffentlichkeitskommunikation trennen.*
+## 4. Prüfungsgespräch zusammenfassen (Strategie)
+* *Zuerst das Thema nennen, dann den Verlauf des Gesagten darstellen und in einem Schlusssatz das Ergebnis des Gesprächs festhalten.*

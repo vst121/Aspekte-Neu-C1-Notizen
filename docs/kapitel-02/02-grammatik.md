@@ -1,38 +1,27 @@
 # Kapitel 02: Hast du Worte? – Grammatik
 
-## 1. Komplexe Satzverbindungen & Konnektoren auf C1-Niveau
+## 1. Möglichkeiten der Redewiedergabe (Modul 1 & Grammatik-Rückschau)
 
-### 1.1 Restriktiv, Adversativ & Konzessiv
-* **insofern als / insoweit als**: einschränkende Begründung (*Sprachkritik ist nur insofern hilfreich, als sie Kontexte berücksichtigt.*).
-* **wenngleich / wennschon**: gehobene konzessive Alternative zu *obwohl* (*Wenngleich Anglizismen polarisieren, bereichern sie manche Fachsprachen.*).
-* **demgegenüber**: Kontrastierung zweier Aussagen im Satzgefüge oder Absatzübergang.
-* **nichtsdestoweniger / gleichwohl**: formelle Fortführung trotz Gegenarguments.
+### 1.1 Präpositionale Ausdrücke mit Dativ
+* **vorangestellt:** *laut* (*Laut der Professorin Miriam Meckel ...*), *nach* (*Nach Angaben von Kerstin Cuhls ...*).
+* **nachgestellt:** *nach* (*Ihrer Meinung nach ...*), *zufolge* (*Dem zweiten Text zufolge ...*).
 
-### 1.2 Modal, Instrumental & Komparativ
-* **indem vs. dadurch, dass**: *Indem* beschreibt die Art und Weise eines Subjekts (*Man schärft den Ausdruck, indem man gezielt Synonyme prüft.*); *dadurch, dass* leitet einen kausalen Mechanismus ein.
-* **in dem Maße, wie**: proportionale Entwicklung (*In dem Maße, wie digitale Kurzformen zunehmen, sinkt die Geduld für lange Perioden.*).
+### 1.2 Nebensätze mit *wie*
+* *Wie Kerstin Cuhls berichtet, wird durch moderne Kommunikationsmittel vieles möglich.*
+* *Wie im zweiten Text beschrieben wird, braucht der Mensch auch Auszeiten.*
+* *Wie es im ersten Text heißt, ist der ständige Zugriff auf Daten ein großer Vorteil.*
 
-## 2. Verdichtung: Nominalisierung, Verbalisierung & Attributierung
+### 1.3 Konjunktiv I (Gegenwart & Vergangenheit)
+* **Gegenwart (Infinitivstamm + Endung):** *sei, seiest, sei, seien, seiet, seien* (Ausnahme *sein*); bei Identität mit dem Indikativ wird **Konjunktiv II** verwendet.
+* **Vergangenheit:** Konjunktiv I von *haben/sein* + Partizip II (*sie habe erkannt, sie sei gewesen*).
 
-### 2.1 Nebensatz → Präpositionalphrase / Genitivattribut
-* *Weil sich der Wortschatz ständig verändert...* → *Aufgrund des ständigen Wandels des Wortschatzes...*
-* *Obwohl viele vor Sprachverfall warnen...* → *Ungeachtet wiederholter Warnungen vor einem Sprachverfall...*
+## 2. Nominal- und Verbalstil (Modul 3 & Grammatik-Rückschau)
 
-### 2.2 Erweiterte Partizipialattribute
-* **Aktiv / Gleichzeitigkeit (Partizip I):** *die den öffentlichen Diskurs prägenden Begriffe*
-* **Passiv / Resultat (Partizip II):** *die in Fachkreisen kontrovers diskutierten Leitlinien*
-* **Auflösungsstrategie:** Subjekt/Kernnomen sichern, Relativsatzprobe anwenden, Partizipialklammer sauber schließen.
-
-## 3. Indirekte Rede, Konjunktiv I & Modusalternativen
-
-* **Konjunktiv I (Standard in Berichten & Kommentaren):** *Der Linguist betont, Sprache sei kein starres System.*
-* **Ersatzformen bei Identität mit Indikativ:** *Konjunktiv II* (*sie hätten*, *sie würden*) oder *laut / gemäß + Gen.* bzw. *nach Aussage von*.
-* **Distanzmarker:** *angeblich, mutmaßlich, vermeintlich* zur Kennzeichnung ungeprüfter Behauptungen.
-
-## 4. Transformations- & Fehleranalyse-Training
-
-| Ausgangssatz | Zielstruktur | Korrektur / Kommentar |
+| Verbalform / Kontext | Nominalform / Kontext | Beispieltransformation |
 | --- | --- | --- |
-| *Obwohl die Debatte emotional geführt wird, bleibt sie produktiv.* | *wenngleich* | *Wenngleich die Debatte emotional geführt wird, bleibt sie produktiv.* |
-| *Man verbessert seinen Stil, weil man Texte laut liest.* | *indem* | *Man verbessert seinen Stil, indem man Texte laut liest.* |
-| *Er sagte, dass sie die Begriffe falsch verstehen.* | *Konjunktiv I / II* | *Er sagte, sie verstünden die Begriffe falsch.* |
+| *Akkusativ-/Dativergänzung* | *Präpositionalattribut* | *Die Forschung beobachtet ...* → *In der Forschung gibt es Beobachtungen zum ...* |
+| *Personalpronomen* | *Possessivpronomen* | *Sie erwerben auch Sprachregeln ...* → *Ihr Erwerb umfasst auch Sprachregeln ...* |
+| *Präpositionalergänzung* | *Präpositionalattribut* | *... von den Normen abweichen* → *Abweichungen von den Normen ...* |
+| *transitive Verben (Passiv)* | *Genitiv / durch + Person* | *... ohne Korrektur der Fehler durch die Eltern* |
+| *intransitive/reflexive Verben* | *Genitiv* | *... eine Verbesserung des Sprachvermögens ...* |
+| *Adverb* | *Adjektiv vor Nominalisierung* | *... die allgemeine Feststellung, dass ...* |
