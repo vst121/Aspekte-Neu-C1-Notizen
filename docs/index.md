@@ -38,34 +38,34 @@ hero:
       link: /kapitel-10/01-wortschatz
 
 features:
-  - title: Kapitel 1 – Alles neu
+  - title: Kapitel 1
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-01/01-wortschatz
-  - title: Kapitel 2 – Wir bleiben im Gespräch
+  - title: Kapitel 2
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-02/01-wortschatz
-  - title: Kapitel 3 – Fair im Handel
+  - title: Kapitel 3
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-03/01-wortschatz
-  - title: Kapitel 4 – Geht das noch besser?
+  - title: Kapitel 4
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-04/01-wortschatz
-  - title: Kapitel 5 – Weil Sie es wert sind
+  - title: Kapitel 5
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-05/01-wortschatz
-  - title: Kapitel 6 – Alles nach Paragraf
+  - title: Kapitel 6
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-06/01-wortschatz
-  - title: Kapitel 7 – Für die Firma
+  - title: Kapitel 7
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-07/01-wortschatz
-  - title: Kapitel 8 – Das hat Konsequenzen
+  - title: Kapitel 8
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-08/01-wortschatz
-  - title: Kapitel 9 – Was kommt jetzt?
+  - title: Kapitel 9
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-09/01-wortschatz
-  - title: Kapitel 10 – Den Job will ich
+  - title: Kapitel 10
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-10/01-wortschatz
 ---
