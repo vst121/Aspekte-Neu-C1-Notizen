@@ -1,28 +1,24 @@
-# Kapitel 01: Alltägliches – Redemittel & Kommunikation 
+# Kapitel 01: Alltägliches – Redemittel & Kommunikation
 
-## 1. Gesprächseinstieg & Rahmung
-* *Ausgangspunkt der heutigen Debatte ist die Frage, wie sich alltägliche Routinen unter veränderten Rahmenbedingungen stabilisieren lassen.*
-* *Auf den ersten Blick wirkt das Thema banal; bei genauerer Analyse zeigt sich jedoch ein deutlicher Strukturwandel.*
-* *Ich möchte den Fokus zunächst auf die Schnittstelle zwischen individuellem Komfort und kollektiver Rücksichtnahme lenken.*
+## 1. Jemanden überreden & Argumente anführen (Modul 2: Vereine)
+* *Ich würde vorschlagen, dass du …*[cite: 141]
+* *Wie wäre es, wenn du mal …?*[cite: 141]
+* *Du könntest doch einfach mal zu … mitkommen?*[cite: 141]
+* *Spring doch einfach über deinen Schatten und komm mit zu …!*[cite: 141]
+* *Hättest du nicht mal Lust, …?*[cite: 141]
+* *Das Besondere daran ist, dass man …*[cite: 141]
+* *Im Gegensatz zu anderen Organisationen kannst du hier …*[cite: 141]
+* *Wichtig für uns ist, dass …* / *Für uns spricht …*[cite: 141]
 
-## 2. Differenzieren, Abwägen & Relativieren
-* *Einerseits lässt sich argumentieren, dass …; andererseits darf man nicht ausblenden, dass …*
-* *Es empfiehlt sich, zwischen kurzfristiger Entlastung und langfristiger Tragfähigkeit zu trennen.*
-* *Diese Einschätzung trifft zu, sofern man die lokalen Gegebenheiten mitberücksichtigt.*
-* *Man sollte den Befund nicht überinterpretieren, zumal verlässliche Langzeitdaten noch ausstehen.*
+## 2. WG-Diskussion: Problem ansprechen, Lösung vorschlagen, widersprechen (Modul 4)
+* **Problem ansprechen:** *Ich finde es nicht gut, wenn …*, *Es gefällt mir nicht, dass …*, *Ich habe ein Problem mit …*, *Es ist nicht fair / in Ordnung, wenn …*, *Ich ärgere mich immer, wenn …*, *Es ist doch ungerecht, wenn …*[cite: 146]
+* **Lösung vorschlagen:** *Vielleicht könnten wir das Problem lösen, indem …*, *Ich schlage vor, dass wir …*, *Könnten wir uns darauf einigen, dass …?*, *Wie wäre es, wenn …?*[cite: 146]
+* **Widersprechen:** *Es stimmt, dass … Trotzdem finde ich …*, *Aus meiner Sicht ist es aber wichtig, dass …*, *Ich sehe das anders: …*, *Ich kann verstehen, dass du/ihr …, aber ich …*, *Ich sehe ein, dass … Dennoch …*[cite: 146]
 
-## 3. Einwände formulieren & konstruktiv entkräften
-* *Dem halte ich entgegen, dass eine pauschale Regelung an der Lebensrealität vieler Haushalte vorbeigeht.*
-* *Der Einwand ist nachvollziehbar, greift aber zu kurz, wenn man die Folgekosten ignoriert.*
-* *Selbst wenn man diesen Punkt akzeptiert, bleibt die Frage der Durchsetzbarkeit offen.*
+## 3. Beschwerdebrief: Probleme schildern & Forderungen stellen (Modul 4)
+* **Probleme schildern:** *Wir müssen Sie darüber informieren, dass …*, *Es ist nicht in Ordnung, dass …*, *Wir sind enttäuscht, dass …*, *Wir möchten uns darüber beschweren, dass …*[cite: 148]
+* **Forderungen stellen:** *Bitte kümmern Sie sich darum, dass …*, *Wir erwarten, dass …*, *Eine Behebung der Mängel sollte …*[cite: 148]
 
-## 4. Schriftliche & mündliche Kommunikation im Alltagskontext
-
-### 4.1 Sachliche Beanstandung / Klärungsbedarf
-* *Bezugnehmend auf unser Gespräch vom [Datum] möchte ich den Sachverhalt noch einmal präzisieren.*
-* *Leider entspricht die erbrachte Leistung nicht den vereinbarten Spezifikationen.*
-* *Ich bitte um eine zeitnahe Rückmeldung, welche Lösungsvarianten im Rahmen Ihrer Kulanzregelung infrage kommen.*
-
-### 4.2 Moderation & Konsensbildung
-* *Lassen Sie uns festhalten, wo bereits Einigkeit besteht, bevor wir die strittigen Punkte vertiefen.*
-* *Welche Kompromisslinie wäre für beide Seiten tragfähig, ohne die Kerninteressen zu gefährden?*
+## 4. Erfahrungsaustausch im Interview-Kontext (Modul 1)
+* *Ich finde, Marc Wittmann hat recht. In Prüfungen vergeht die Zeit immer viel zu schnell, weil …*[cite: 139, 140]
+* *Ich glaube nicht, dass das stimmt. Trotzdem …*[cite: 140]

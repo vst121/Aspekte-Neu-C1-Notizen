@@ -1,40 +1,28 @@
-# Kapitel 01: Alltägliches – Grammatik 
+# Kapitel 01: Alltägliches – Grammatik
 
-## 1. Komplexe Satzverbindungen & Konnektoren auf C1-Niveau
+## 1. Konnektoren (Modul 1 & Grammatik-Rückschau)
 
-### 1.1 Kausal, Konsekutiv & Konditional
-* **angesichts + Gen.**: *Angesichts steigender Energiepreise überprüfen viele Haushalte ihren Verbrauch.*
-* **insofern als / insoweit als**: schränkt eine Begründung ein (*Die Maßnahme greift nur insofern, als sie konsequent kontrolliert wird.*).
-* **infolgedessen / demzufolge**: markiert eine logische Konsequenz im Textfluss.
-* **vorausgesetzt, dass / unter der Voraussetzung, dass**: formale Bedingung.
+| Konnektor | Satztyp / Verknüpfung | Funktion / Bedeutung | Beispiel aus dem Kapitelkontext |
+| --- | --- | --- | --- |
+| *wenn, falls* | Nebensatz | Bedingung | *Ich achte nicht auf die Zeit, wenn ein spannender Krimi läuft.*[cite: 150] |
+| *außer wenn* | Nebensatz | einschränkende Bedingung (= *wenn ... nicht*) | *Die Zeit vergeht schnell, außer wenn man jung ist.*[cite: 140, 150] |
+| *es sei denn* | Hauptsatz (Position/Verbstellung beachten) | einschränkende Bedingung | *Die Zeit vergeht schnell, es sei denn, man ist jung.*[cite: 140, 150] |
+| *dann* | Hauptsatz | meist positive Folge | *Man muss auch mal nichts tun, dann kommen viele neue Gedanken.*[cite: 150] |
+| *folglich, demnach, somit, infolgedessen* | Hauptsatz | Folge | *Ein Kind erlebt täglich etwas Neues, somit empfindet es die Zeit sehr intensiv.*[cite: 140, 150] |
+| *sonst, andernfalls* | Hauptsatz | negative Folge | *Der Alltag darf keine Routine sein, andernfalls vergeht die Zeit schneller.*[cite: 139, 140, 150] |
 
-### 1.2 Konzessiv, Adversativ & Modal
-* **ungeachtet + Gen.**: *Ungeachtet aller Appelle bleibt das Parkproblem bestehen.*
-* **demgegenüber**: Kontrastierung zweier gleichwertiger Sachverhalte.
-* **wohingegen / währenddessen**: Gegenüberstellung von Entwicklungen oder Gleichzeitigkeit.
-* **dadurch, dass / indem**: Instrumentale Präzisierung (Achtung: *indem* nicht für Folgen verwenden).
+## 2. Trennbare und untrennbare Verben (Modul 3 & Grammatik-Rückschau)
 
-## 2. Verdichtung: Nominalisierung, Verbalisierung & Attributierung
+Die Vorsilben **durch-, über-, um-, unter-, wider-** und **wieder-** können trennbar oder untrennbar sein[cite: 144, 150]. Als Orientierung gilt die Betonung: Vorsilbe betont → trennbar; Vorsilbe unbetont → untrennbar[cite: 144, 150].
 
-### 2.1 Nebensatz → Präpositionalphrase / Genitivattribut
-* *Weil sich die Arbeitszeiten flexibilisieren...* → *Aufgrund der zunehmenden Flexibilisierung der Arbeitszeiten...*
-* *Obwohl die Mieten stark gestiegen sind...* → *Trotz stark gestiegener Mieten...*
+* **durch-:** *trennbar:* *durchfallen, durchführen, durchhalten, durchkommen, durchmachen, durchsehen* | *untrennbar:* *durchleben, durchqueren* | *beides:* *durchbrechen, durchdenken, durchdringen, durchfahren, durchlaufen, durchschauen, durchsetzen*[cite: 150]
+* **über-:** *trennbar:* *überlaufen, übersiedeln, überkochen* | *untrennbar:* *(sich) überarbeiten, überblicken, überdenken, überfordern, übergeben, überraschen, überreden, überrennen, übertreiben* | *beides:* *übergehen, übersetzen, überstehen, übertreten, überziehen*[cite: 150]
+* **um-:** *trennbar:* *umbauen, umdenken, umfallen, umkehren, umladen, umsteigen, umstoßen, umtauschen, umziehen* | *untrennbar:* *umarmen, umgeben, umkreisen, umzäunen* | *beides:* *umfahren, umfliegen, umgehen, umschreiben, umstellen*[cite: 150]
+* **unter-:** *trennbar:* *unterbringen, untergehen, unterordnen* | *untrennbar:* *unterbrechen, unterdrücken, unterschätzen, unterscheiden, unterschreiben* | *beides:* *unterhalten, unterstellen, unterziehen*[cite: 150]
+* **wider-:** *trennbar:* *widerhallen, widerspiegeln* | *untrennbar:* *widerfahren, widerlegen, sich widersetzen, widersprechen, widerstehen*[cite: 150]
+* **wieder-:** *trennbar:* *wiederfinden, wiederkommen, wiedersehen* | *beides:* *wiederholen*[cite: 150]
 
-### 2.2 Erweiterte Partizipialattribute
-* **Partizip I (aktiv, gleichzeitig):** *die im Alltag häufig unterschätzten Faktoren* (Passiv/Zustand) vs. *die den Alltag prägenden Routinen* (aktiv).
-* **Lesehilfe für Schachtelsätze:** Kernnomen zuerst identifizieren, dann Partizipialgruppe von hinten nach vorn auflösen.
-
-## 3. Modalität, Passiversatzformen & subjektive Modalverben
-
-* **Passiversatzformen:** *sein + zu + Infinitiv* (Notwendigkeit/Möglichkeit: *Diese Regelung ist im Alltag kaum umsetzbar.*), *-bar*-Adjektive (*reklamierbar, nachvollziehbar*).
-* **Subjektiver Gebrauch (Vermutung / Hörensagen):**
-  * *sollen* (Behauptung Dritter): *Der Vermieter soll die Sanierung verschoben haben.*
-  * *dürften* (hohe Wahrscheinlichkeit): *Die Kosten dürften höher ausfallen als veranschlagt.*
-
-## 4. Transformations- & Fehleranalyse-Training
-
-| Ausgangssatz | Zielstruktur | Korrektur / Kommentar |
-| --- | --- | --- |
-| *Er hat den Vertrag gekündigt, weil er umgezogen ist.* | *aufgrund + Gen.* | *Aufgrund seines Umzugs hat er den Vertrag gekündigt.* |
-| *Man muss das Problem schnell lösen.* | *sein + zu + Inf.* | *Das Problem ist zeitnah zu lösen.* |
-| *Die Nachbarn haben sich beschwert, obwohl es ruhig war.* | *ungeachtet + Gen.* | *Ungeachtet der vermeintlichen Ruhe beschwerten sich die Nachbarn.* |
+## 3. Transformations- & Satzbau-Check
+* *Der häufige Blick auf das Handy spiegelt die Hektik wider.* (trennbar im Präsens: *spiegelt ... wider*)[cite: 144, 150]
+* *Viele haben noch nicht durchschaut, wie viel Zeit sie verspielen.* (untrennbar im Partizip II: *durchschaut*)[cite: 144, 150]
+* *Wir sollten dazu übergehen, unser Nutzungsverhalten zu kontrollieren.* (trennbar mit *zu*: *übergehen*)[cite: 144, 150]

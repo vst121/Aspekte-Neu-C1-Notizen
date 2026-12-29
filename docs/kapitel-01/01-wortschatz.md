@@ -1,58 +1,37 @@
-# Kapitel 01: Alltägliches – Wortschatz (S. 1–23)
+# Kapitel 01: Alltägliches – Wortschatz
 
 ## 1. Themenfelder & Kernbegriffe
 
-### 1.1 Routinen, Zeitökonomie & Entschleunigung
-* **der Tagesablauf, -läufe**: strukturierte Abfolge täglicher Aktivitäten
-* **die Pendlerstrecke, -n**: täglicher Arbeitsweg zwischen Wohn- und Arbeitsort
-* **die Entschleunigung (Sg.)**: bewusste Reduktion von Tempo und Reizüberflutung
-* **das Zeitfenster, -**: begrenzter Zeitraum für eine Aufgabe oder Terminvergabe
-* **die Taktung, -en**: zeitliche Frequenz (z. B. im ÖPNV oder in Arbeitsprozessen)
-* **die Verinselung (Sg.)**: Zersplitterung von Zeit- und Lebensräumen
-* **chronisch überlastet**: dauerhaft an der Kapazitätsgrenze operierend
+### 1.1 Zeitgefühl, Routinen & Entschleunigung
+* **der Zeitgeist (Sg.)**, **zeitweise**, **die Zeitverschwendung**, **der Zeitdruck**, **der Zeitpunkt**, **zeitraubend**, **zeitaufwendig**, **zeitgemäß**, **der Zeitunterschied**, **zeitgleich**, **der Zeitraum**, **zeitsparend**, **zeitlos**, **das Zeitalter**, **zeitig**[cite: 139]
+* **die Entschleunigung (Sg.)**, **die Neuartigkeit**, **das Gedächtnis**, **die Gegenwart**, **zukunftsorientiert**, **routiniert**[cite: 139]
+* **Ausdrücke zum Thema „Zeit“:** *Die Zeit rast.*, *Mir läuft die Zeit davon.*, *Die Zeit vergeht wie im Flug.*, *Es ist höchste Zeit!*, *Lass uns keine Zeit verlieren.*[cite: 139]
 
-### 1.2 Wohnen, Nachbarschaft & Infrastruktur
-* **das Mietverhältnis, -se**: rechtliche Beziehung zwischen Mieter und Vermieter
-* **die Hausordnung, -en**: verbindliche Nutzungs- und Ruhe规eln im Mehrparteienhaus
-* **die Lärmbelästigung, -en**: störende Geräuscheinwirkung im Wohnumfeld
-* **die Fluktuation, -en**: häufiger Wechsel von Bewohnern oder Nachbarn
-* **die Anonymisierung (Sg.)**: Rückgang persönlicher Sozialkontakte im Quartier
-* **der Gemeinschaftsgarten, -gärten**: kollektiv bewirtschaftete Grünfläche
-* **die Nebenkostenabrechnung, -en**: jährliche Aufstellung der Betriebskosten
+### 1.2 Vereine & ehrenamtliches Engagement
+* **der/die Vorsitzende eines Vereins**, **etw. bewirken**, **etw. ehrenamtlich machen**, **das Vereinsleben gestalten**, **der Vereinsgeist**, **die Vereinsmeierei**, **einem Verein beitreten**, **Gleichgesinnte**[cite: 141]
+* **Engagement-Motive:** *soziales Engagement*, *in Notlagen helfen*, *Netzwerke knüpfen*, *günstige Gebühren*, *Langeweile vertreiben*[cite: 141]
 
-### 1.3 Konsum, Service & Reklamation
-* **die Reklamation, -en**: formelle Beanstandung eines Mangels oder einer Leistung
-* **die Kulanz (Sg.)**: freiwilliges Entgegenkommen ohne rechtliche Verpflichtung
-* **die Gewährleistung, -en**: gesetzliche Mängelhaftung des Verkäufers
-* **das Preis-Leistungs-Verhältnis**: Relation zwischen Kosten und Nutzen
-* **die Bagatelle, -n**: geringfügiger Anlass oder Streitpunkt
-* **die Kaufzurückhaltung (Sg.)**: sinkende Konsumbereitschaft
+### 1.3 Handynutzung, Medien & Aufmerksamkeit
+* **achtsam sein**, **das Handy entsperren / sperren**, **klammheimlich**, **der Klickgarant**, **eine Runde zocken**, **überrannt werden**[cite: 143]
+* **aus dem Artikel „Die Zeit-Raffer“:** *Spielsucht*, *Glücksspielautomat*, *reduzierte Aufmerksamkeit*, *Erholungsphasen*, *„doing mode“* vs. *„being mode“*, *gesamtgesellschaftliches Experiment*[cite: 143, 144]
 
-## 2. Funktionsverbgefüge & gehobene Kollokationen
+### 1.4 Wohnen, WG-Leben & Mängelanzeige
+* **die Wohngemeinschaft (WG)**, **das WG-Casting**, **der Hauptmieter**, **der Putzplan**, **die Mahnung**, **Dauergast**, **die Gemeinschaftskasse**, **Genossenschaftsanteile**, **Selbstversorger**[cite: 145, 146, 147, 151]
+* **Wohnungsmängel:** *defekte Heizung*, *Warmwasser*, *undichte Fenster / Wohnungstür*, *Zugluft*, *Mängel beseitigen / beheben*, *Mieterschutzbund**[cite: 148]
+* **Dinge des Alltags (DACH):** *Kaffeefilter*, *Klettverschluss*, *Aspirin*, *Strandkorb*, *Schnuller*, *Nähmaschine*[cite: 149]
+* **Nachhaltigkeit (Sieben Linden):** *ökonomisch*, *dauerhaft*, *laufende Unkosten*, *Bürgermeister*, *Verpflegung*, *Küchendienst*, *Probezeit*, *energieeffizient*, *Acker*, *Ökobilanz*[cite: 151]
 
-| Kollokation / FVG | Rektion | Synonym / Präzisierung | Beispielsatz im Kontext |
-| --- | --- | --- | --- |
-| *Abhilfe schaffen* | *bei / für + Dat.* | beheben, lösen | Bei wiederkehrender Lärmbelästigung muss die Verwaltung zeitnah Abhilfe schaffen. |
-| *in Kauf nehmen* | *+ Akk.* | akzeptieren, hinnehmen | Viele Berufstätige nehmen längere Pendelzeiten für ein ruhigeres Umfeld in Kauf. |
-| *in Anspruch nehmen* | *+ Akk.* | nutzen, beanspruchen | Digitale Bürgerservices werden inzwischen von immer mehr Haushalten in Anspruch genommen. |
-| *Wert legen* | *auf + Akk.* | priorisieren | In der Nachbarschaft wird großer Wert auf verlässliche Ruhezeiten gelegt. |
-| *Rücksicht nehmen* | *auf + Akk.* | berücksichtigen | Schichtarbeitende hoffen darauf, dass Nachbarn auf ihre Schlafzeiten Rücksicht nehmen. |
-| *zur Sprache bringen* | *+ Akk.* | thematisieren | Das Thema Mülltrennung wurde auf der Eigentümerversammlung erneut zur Sprache gebracht. |
-| *in Frage stellen* | *+ Akk.* | anzweifeln | Pauschale Verbote im Alltag werden zunehmend in Frage gestellt. |
+## 2. Kollokationen, Verben & Wendungen
 
-## 3. Wortbildung & Registerkontrast
+| Wendung / Verb | Kontext / Rektion | Bedeutung im Kapitel |
+| --- | --- | --- |
+| *etw. in Kauf nehmen* | *+ Akk.* | Alltags- oder WG-Kompromisse akzeptieren[cite: 146, 147] |
+| *sich zurückziehen* | *in + Akk.* | Rückzugsort / Privatsphäre nutzen (z. B. Bauwagen, eigene vier Wände)[cite: 147, 151] |
+| *über seinen Schatten springen* | *idiomatisch* | Hemmungen überwinden (z. B. bei Vereinsangeboten)[cite: 141] |
+| *etw. zur Sprache bringen* | *+ Akk.* | Konflikte oder Regeln im WG-Gespräch ansprechen[cite: 145, 146] |
+| *Abhilfe schaffen* | *bei / für + Dat.* | Mängel oder Störungen beheben[cite: 148] |
+| *mit etw. einhergehen* | *mit + Dat.* | gemeinsam auftreten (z. B. Nachhaltigkeit und Gemeinschaft)[cite: 151] |
 
-* **Nominalisierungen:** *entschleunigen* → *die Entschleunigung*; *reklamieren* → *die Reklamation*; *verbindlich* → *die Verbindlichkeit*.
-* **Präfix- & Partikelverben (Nuancen):**
-  * *abwägen* (sorgfältig vergleichen) vs. *aufwiegen* (durch einen Vorteil kompensieren)
-  * *ausblenden* (gezielt ignorieren) vs. *übersehen* (unabsichtlich nicht bemerken)
-* **Registervergleich:**
-  * *Umgangssprache:* „Das nervt mich total, wenn ständig jemand bohrt.“
-  * *Standard / Sachlich:* „Dauerhafte Bauarbeiten im Haus beeinträchtigen die Konzentration erheblich.“
-  * *Formell / Beschwerde:* „Hiermit mache ich auf eine wiederholte Unterschreitung der Nachtruhe aufmerksam.“
-
-## 4. Aktive Wortschatzübungen (Selbsttest)
-
-1. Ergänze das passende FVG: *Die Stadtwerke haben angekündigt, bis Freitag ____ zu schaffen.*
-2. Forme um (Verb → Nomen): *Dass immer mehr Einkäufe online abgewickelt werden, verändert den Einzelhandel.*
-3. Unterscheide kontextuell: *Kulanz* vs. *Garantie*.
+## 3. Wortbildung & Kurzgeschichten-Impuls
+* **Literarische Kurztexte (Einstieg):** *Scheidungsgrund* (Jakob Arjouni), *Ein Traumtag* (Christian Futscher), *Eine kurze Geschichte* (Franz Hohler), *Verabschiedung* (Anton Čechov)[cite: 137, 138].
+* **Nominalisierung & Komposita:** *Nutzungsverhalten*, *Mängelbeseitigung*, *Gemeinschaftskasse*[cite: 144, 147, 148, 151].
